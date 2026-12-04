@@ -1,8 +1,8 @@
 # laugh-off
 
-![make.fun](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)
-![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/prastyairawan12-ux/laugh-off/rank.svg)
-![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/prastyairawan12-ux/laugh-off/reward.svg)
+[![Bounty](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![Rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/prastyairawan12-ux/laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![Reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/prastyairawan12-ux/laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
 ## Entry
 
